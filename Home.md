@@ -19,6 +19,7 @@
 * **高適應性與可擴展性**: 無論是初學者還是資深開發者，**Paradoxism** 都能提供靈活的解決方案，適應不同項目的需求。
 
 ## 使用範例
+只需要在函數上方加入@agent即可設定語言模型，system prompt，而在docstring還可以設定固定的static instruction。在函數上的type hinting會轉為強制型別檢查。而其中的prompt則是根據
 
 ```python
 # paradoxism
