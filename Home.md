@@ -20,7 +20,7 @@
 
 ## 使用範例
 
-```
+```python
 # paradoxism
 @agent('gpt-4o',system_prompt='你是一個有10年以上口譯經驗且曾經旅居海外的英語翻譯師')
 def en_translator(sentence:str)->str:
@@ -33,7 +33,7 @@ def en_translator(sentence:str)->str:
 
 經過 **Paradoxism** 的處理後，自動生成的 Python 代碼：
 
-```
+```python
 print(en_translator('紅豆生南國，春來發幾枝。願君多採擷，此物最相思')) 
 -----------------------------------------------------------------------
 
