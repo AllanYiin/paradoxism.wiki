@@ -20,19 +20,32 @@
 
 ## 使用範例
 
+
+## 使用範例
+
 ```
-# 偽代碼
-定義一個函數來計算兩數相加
-將結果返回
+# paradoxism
+@agent('gpt-4o',system_prompt='你是一個有10年以上口譯經驗且曾經旅居海外的英語翻譯師')
+def en_translator(sentence:str)->str:
+    """
+    你懂得根據輸入內容的原意與語境，在最大程度保留原本文字的風格與言外之意的情況下，翻譯成兼具信達雅的英文版本
+    """
+    result=prompt(f'請將以下內容翻譯成英文，直接輸出，無須解釋:\n\n"""{sentence}"""')
+    return result
 ```
 
 經過 **Paradoxism** 的處理後，自動生成的 Python 代碼：
 
 ```
-def add_two_numbers(a, b):
-    return a + b
+print(en_translator('紅豆生南國，春來發幾枝。願君多採擷，此物最相思')) 
+-----------------------------------------------------------------------
+
+"""紅豆生南國，春來發幾枝。願君多採擷，此物最相思"""
+agent en_translator executed in 3.0094 seconds
+Red beans grow in the southern land, how many sprout in springtime's hand. I wish you to gather more, for this is what most evokes longing.
 
 ```
+
 
 ## 專案願景
 
