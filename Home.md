@@ -1,4 +1,4 @@
-<img src='https://github.com/AllanYiin/paradoxism/blob/master/images/PARADOXISM_LOGO.png' height=360 width=360/>
+<img src='https://github.com/AllanYiin/paradoxism/blob/main/images/PARADOXISM_LOGO.png' height=360 width=360/>
 
 ## Prompt like a Human, Perform like a Machine
 
